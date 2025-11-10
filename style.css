@@ -1,0 +1,313 @@
+ body{
+            background-color: lightblue;
+
+        
+            width: 100%;
+        }
+        .var{
+          
+            height: auto;
+           
+        }
+        .var ul li {
+            display: inline-block;
+            padding: 25px;
+            background-color: blue;
+            
+            
+        }
+        .var ul li > a{
+            display:inline-block;
+            font-size: 1.0rem;
+            color: white;
+            text-decoration: none; 
+            font-weight: bold; 
+            padding: 15px;
+        }
+        .var ul li > a:hover{
+            background-color: green;
+            padding: 15px;
+            cursor: pointer;
+            border-radius: 12px;
+        
+        }
+        .var ul{
+            background-color: blue;
+            margin-top: -330px;
+            position: fixed;
+            width: 100%;
+            
+            
+        }
+       .h1{
+            text-align: center;
+            color: blue;
+            background-image:url(photo_2025-04-11_01-02-40.jpg);
+            padding: 20px;      
+            width: 100%; 
+            position: fixed;
+            margin-top: -400px;
+ 
+                
+           
+        }
+        footer{
+            color:white;
+            margin-top: 100%;
+            padding: 50px;
+            background-color: blue;
+            font-size: 1.2rem;
+            text-align: center;
+            width: 100%;
+        }
+        footer h2{
+            font-size: 1.2rem;
+            text-align: center;
+            font-weight: lighter;
+            
+        }
+        h3{
+            text-align: center;
+            margin-top:-16%;
+            padding:70px;
+            background-color: cyan;
+            font-size: 2.2rem;
+            position: fixed;
+            width: 100%;
+        }
+        h4{
+            background-image: url(photo_2025-04-11_01-02-40.jpg);
+        }
+        .drop{
+            float: right;
+        }
+        /*home style*/
+         .photo img{
+                width:200px;
+                height: 150px;
+                margin-top: 8%;
+            }
+            .photo{
+                margin-top: 25%;
+            }
+            /*login style start*/
+           .input_feild h6{
+                text-align: center;
+                font-size: 1.0rem;
+              
+
+            }
+        .input_feild{
+            
+            display: flex;
+            flex-direction: column;
+           margin-top: 27%;
+
+                
+            }
+            .input_feild input{
+                outline: none;
+            width: 35%;
+                font-size: 1.0rem;
+                border: none;
+                padding: 15px;
+                box-shadow: 0px 0px 15px rgba(0,0,0.5);
+                border-radius: 12px;
+                cursor: pointer;
+
+              
+
+            }
+            .input_feild input:hover{
+                box-shadow: 1px 2px 24px rgba(94, 82, 58, 0.573);
+                  background-color:cyan;
+            }
+            .input_feild input:focus{
+                box-shadow: rgba(88, 88,246,0.573);
+              
+            }
+             .input_feild .lab{
+                font-size: 1.3rem;
+                font-weight: 700;
+             }
+             .input_feild .but{
+                border-radius: 12px;
+               width: 110px;
+               height: 50px;
+                cursor: pointer;
+                transition: 0ms;
+                border: 3px solid blue;
+                background-color:white;
+                color: white;
+                font-weight: 1000;
+                font-size: 1.0rem;
+                color: blue;
+               
+                
+             }
+             .input_feild .but:hover{
+                background-color: cyan;
+
+             }
+             .input_feild .but1{
+                border-radius: 12px;
+               width: 110px;
+               height: 50px;
+                cursor: pointer;
+                transform: all 0.3s;
+                border: 3px solid blue;
+            margin-left: 300px;
+            margin-top: -50px;
+                background-color:red;
+                color: white;
+                font-weight: 500;
+                font-size: 1.0rem;
+
+             }
+             .input_feild .but1:hover{
+                background-color: cyan;
+             }
+           /*rigister start*/
+           .input_feild2{
+            
+            display: flex;
+            flex-direction: column;
+           margin-top:25%;
+
+                
+            }
+            .input_feild2 input{
+                outline: none;
+            width: 15%;
+                font-size:bold;
+                border: whitesmoke;
+                padding: 20px;
+                box-shadow: white;
+                border-radius: 12px;
+                cursor: pointer;
+                border-style: outset;
+    
+            }
+            .input_feild input2:hover{
+                box-shadow: 1px 2px 24px rgba(94, 82, 58, 0.573);
+                  background-color:cyan;
+            }
+            .input_feild2 input:focus{
+                box-shadow: rgba(88, 88,246,0.573);
+                
+              
+            }
+             .input_feild2 .lab2{
+                font-size: 1.3rem;
+                font-weight: 700;
+             }
+             .input_feild2 .but2{
+                border-radius: 12px;
+              width: 50%;
+               height: 50px;
+                cursor: pointer;
+                transition: 0ms;
+                border: 3px solid blue;
+                background-color:white;
+                color: white;
+                font-weight: 1000;
+                font-size: 1.0rem;
+                color: blue;
+               
+                
+             }
+             .input_feild2 .but2:hover{
+                background-color: cyan;
+
+             }
+             .input_feild2 .but2{
+                border-radius: 12px;
+               width: 110px;
+               height: 50px;
+                cursor: pointer;
+                transform: all 0.3s;
+                border: 3px solid blue;
+            margin-left: 300px;
+            margin-top: -50px;
+                background-color:red;
+                color: white;
+                font-weight: 500;
+                font-size: 1.0rem;
+
+             }
+             .input_feild2 .but3:hover{
+                background-color: cyan;
+             }
+             .input_feild2 .but3{
+                border-radius: 12px;
+               width: 35%;
+               height: 50px;
+                cursor: pointer;
+                transition: 0ms;
+                border: 3px solid blue;
+                background-color:white;
+                color: white;
+                font-weight: 1000;
+                font-size: 1.0rem;
+                color: blue;
+                margin-left: 100px;
+            
+             }
+             /*herarchey style start*/
+           dropbtn {
+  background-color: #4CAF50;
+  color: white;
+  padding: 16px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {background-color: #f1f1f1}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.dropdown:hover .dropbtn {
+  background-color: #3e8e41;
+}  
+td,th{
+    margin-top: -30%;
+    border: 1px rgb(48, 5, 7) solid;
+    
+}
+td{
+    background-color: aqua;
+}
+th{
+    background-color: blueviolet;
+}
+   /*about style */
+   h5{
+    margin-top: 30%;
+    font-size: 2.5rem;
+    background-color: tomato;
+    padding: 90px;
+   }        
